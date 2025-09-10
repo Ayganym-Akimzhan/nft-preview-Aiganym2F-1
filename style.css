@@ -1,0 +1,90 @@
+body {
+  background-color: hsl(217, 54%, 11%);
+  font-size: 18px;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+.container {
+  background-color: hsl(216, 50%, 16%);
+  padding: 25px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  max-width: 350px;
+  gap: 20px;
+}
+.cubic {
+  border-radius: 15px;
+  position: relative;
+  overflow: hidden;
+}
+.cub-image {
+  width: 350px;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+  border-radius: 15px;
+}
+.overlay {
+  background-color: rgba(0, 255, 255, 0.531);
+  position: absolute;
+
+  width: 350px;
+  height: 350px;
+  border-radius: 15px;
+  top: 32px;
+  left: 374px;
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.wrapper:hover .overlay {
+  opacity: 1;
+}
+.name {
+  color: white;
+}
+.grey {
+  color: hsl(215, 51%, 70%);
+}
+.ethereum {
+  display: flex;
+  align-items: center;
+  color: cyan;
+}
+.ethereum img {
+  width: 15px;
+  height: 15px;
+}
+.clock {
+  display: flex;
+  align-items: center;
+}
+.creation {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+}
+.creation img {
+  width: 40px;
+  height: 40px;
+}
+hr {
+  width: 350px;
+}
+.info {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.white {
+  color: white;
+}
